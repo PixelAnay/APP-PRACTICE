@@ -13,5 +13,5 @@ class Student:
         print(self.name)
         print(marks)
 
-s = Student("Aishwarya")
+s = Student("Anay")
 s.show()
