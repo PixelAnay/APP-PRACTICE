@@ -12,7 +12,7 @@ class Student:
         else:
             print("Invalid marks")
 
-s = Student("Aishwarya", 85)
+s = Student("Anay", 85)
 
 print(s.name)
 print(s.get_marks())
